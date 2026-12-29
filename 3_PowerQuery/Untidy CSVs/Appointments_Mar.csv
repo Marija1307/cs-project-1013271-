@@ -1,0 +1,22 @@
+﻿AppointmentID,ServiceID,Service,ClientID,Client,EmployeeID,Employee,Date,Time,Month,Day,Price,Duration,Status,Peak?,High-value cancellation?,ManagerID,Manager
+A7,SE01,Damaged & dry hair treatment,C9,Jazmine Mills,E_117,Cheryl Warner,23/03/2026,00/01/1900,March,Monday,"$1,600.00 ",60 MINUTES,  CANCELLED,TRUE,TRUE,M12,LUCINDA Burton
+,SE01,Damaged & dry hair treatment,c 9,Jazmine Mills,E_117,Cheryl Warner,23/03/2026,00/01/1900,March,Monday,"$1,600.00 ",60 minutes,Cancelled,TRUE,TRUE,M12,Lucinda Burton
+,,,,,,,,,,,,,,,,,
+A17,SE08,Bleaching,c26, Zaina Sutherland,E_12 2,Lee Clark,28/03/2026,19:15,March,SATURDAY,"$2,000.00 ",90 Minutes,Completed,FALSE,FALSE,M17,Santiago Bridgers
+A28,se09,Hair curling,C15,carys Browne,E_103,Uzair Ortega,01/03/2026,18:30,March,Sunday,$500.00 ,45 minutes,Completed,FALSE,FALSE,m02,AMAYA COLEMAN
+,,,,,,,,,,,,,,,,,
+A38,SE03,  Butterfly cut,C17,Nelson Wright,E_104,Minnie Seymour,12:00:00 am,15:45, march,Thursday,$300.00 ,45minutes,Completed,TRUE,FALSE,M  02,Amaya Coleman
+A57,SE22,Haircut (other),C47,George Myers,E_112,Iza ak Stevenson,23/03/2026,16:00, March ,MONDAY,$400.00 ,45 minutes,Completed,TRUE,FALSE,M02,Amaya Coleman
+A 66,se11,Highlights,c31,Thomas reynolds,E_119,malachi bates,12/03/2026,16:45,March,   Thursday,"$2,000.00 ",120 minutes,Completed,TRUE,FALSE,m 0 9,Bella Sutton
+A 66,se 11,Highlights,C31,Thomas Reynolds,E_119,Malachi Bates,12/03/2026,16:45,March,   Thursday,"$2,000.00 ",120 minutes,COMPLETED,TRUE,FALSE,M09,BELLA SUTTON
+A72,SE07,Hair coloring (other),C3,Carys Mann,E_102,  Jane Green,27/03/2026,13:00,March,Friday,"$1,200.00 ",90 minutes,Completed,TRUE,FALSE,M05,   Angelo Valdez
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+A82,SE09,Hair curling,C28,Martin Lee,E_10 1,Louisa John son,17/03/2026,11:30,  march,Tuesday,$500.00 ,45 minutes,Completed,FALSE,FALSE,m0 1,Clementine Phillips
+A108,SE17,curtain bangs,C 50,  Erika Brennan,E_102,Jane Green,46107,12:45,  March,Thursday,$400.00 ,45 minutes,Completed,FALSE,FALSE,M07,Sami Li
+A111,SE14,Layered haircut,c 5,caleb potts,e_123,Evan   Kelly,"XDR46,105.00",10:45,March, Tuesday,$300.00 ,45 MINUTES%,Completed,FALSE,FALSE,M1 1,Taylor Mac
+A115,SE12,Bridal hairstyle,C10,Harrison Burns,E_1 09,Omari Lovell,16/03/2026, 3/7,March,Monday,"$6,000.00 ",120 minutes,COMPLETED,FALSE,FALSE,M25,SHEA PAGE
+  A130,SE08,bleaching,C4  7,George Myers,e 143,Pearl Moon,16/03/2026,8:00,March,Monday,"$2,000.00 ",90 minutes,Completed,FALSE,FALSE,M04,Rupert Dean
+A148,SE21,Regular haircut,C6,Nico O'Brien,E_118,   Anaya Wells,16/03/2026,14:15,March,mon day,$300.00 ,30 minutes,Completed,TRUE,FALSE,M22,   Stanley Hyde
+A148,SE21,  regular hair cut,C6,Nico O'Brien,E_118,   Anaya Wells,16/03/2026,14:15,March,Monday,$300.00 ,30 Minutes,Completed,TRUE,FALSE,M22,   Stanley Hyde
+A153,SE19,   Mullet,   C24,Dion Stephens,e 101,Louisa Johnson,4.61E+04,11:45,March,frid ay,$300.00 ,45 minutes,Completed,TRUE,FALSE,M16,Elliot Chan

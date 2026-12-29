@@ -1,0 +1,13 @@
+﻿AppointmentID,ServiceID,Service,ClientID,Client,EmployeeID,Employee,Date,Time,Month,Day,Price,Duration,Status,Peak?,High-value cancellation?,ManagerID,Manager
+A31,SE 10,Hair straightening,C39,Abu Marsh,E_117,Cheryl Warner,4633700.00%,37.50%,November,Wednesday,$300.00 ,30 minutes,   completed,FALSE,FALSE,m03,      Suzanne Leigh
+  a31,SE10,Hair straightening,  c39,   abu marsh,E_117,Cheryl Warner,4633700.00%,37.50%,November,Wednesday,$300.00 ,30 minutes,Completed,FALSE,FALSE,M03,Suzanne Leigh
+,,,,,,,,,,,,,,,,,
+A32,   SE18,  TRIM,C28,   MARTIN LEE,e_118,  ANAYA WELLS,4633900.00%,43.75%,   November,Friday,$200.00 ,30 minutes,  COMPLETED,TRUE,FALSE,M02,Amaya Coleman
+,,,,,,,,,,,,,,,,,
+a 50,SE17,Curtain bangs,C9,Jazmine Mills,E_128,Roy Bell,4633100.00%,68.75%,November,Thursday,$400.00 ,45 minutes,Completed,TRUE,FALSE,M03,Suzanne Leigh
+A76,se13,   BLUNT HAIR CUT,c11,NAVYKHAN,   e_139,Christian Jenkins,4635500.00%,45.83%,November,Sunday,$200.00 ,30 MINUTES,Cancelled,FALSE,FALSE,  m10,Edwin Richardson
+  A76,SE13,Blunt haircut,C11,Navy Khan,E_139,   CHRISTIAN  JENKINS,4635500.00%,45.83%,November,SUNDAY,$200.00 ,30 minutes,Cancelled,FALSE,FALSE,M10,Edwin Richardson
+A79,SE10,Hair straightening,C9,Jazmine Mills,E_115,Alex Mills,4633400.00%,66.67%,November,Sunday,$300.00 ,30 minutes,  CANCELLED,TRUE,FALSE,M08,ASHER WOOD
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+    A136,   se14,    LAYERED HAIRCUT,   c 12,EDDIE shaw,   E_109,OMARI LOVELL,30/11/2026,17:15,November,MONDAY,$300.00 ,45 minutes,   completed,FALSE,FALSE,    m25,  SHEA PAGE

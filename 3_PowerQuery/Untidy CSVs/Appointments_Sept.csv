@@ -1,0 +1,21 @@
+﻿AppointmentID,ServiceID,Service,ClientID,Client,EmployeeID,Employee,Date,Time,Month,Day,Price,Duration,Status,Peak?,High-value cancellation?,ManagerID,Manager
+a5,SE03,BUTTERFLY CUT,c 50,Erika Brennan,E_139,CHRISTIAN JENKINS,09/09/2026,44.79%,September,Wednesday,$300.00 ,45 MINUTES,Completed,FALSE,FALSE,M05,ANGELO Valdez
+A5,SE03,Butterfly cut,C50,Erika Brennan,E_139,Christian Jenkins,09/09/2026,44.79%,September,WEDNESDAY,$300.00 ,45 minutes,Completed,FALSE,FALSE,m05,Angelo Valdez
+A40,SE07,Hair coloring (other),C49,  CODY NEWTON,e_123,Evan Kelly,30/09/2026,54.17%,  SEPTEMBER,Wednesday,"$1,200.00 ",90 minutes,COMPLETED,FALSE,FALSE,M05,Angelo Valdez
+  a 55,SE04,Hair coloring (red),  c27,Perry Knight,E_104,   MINNIE SEYMOUR," XDR46,274.00 ",81.25%,September,Wednesday,"$1,000.00 ",90 minutes,Completed,FALSE,FALSE,M11,Taylor Mac
+,,,,,,,,,,,,,,,,,
+A67,se11,HIGHLIGHTS,C49,Cody Newton,E_134,India Goodman," XDR46,281.00 ",60.42%,September,Wednesday,"$2,000.00 ",120 Minutes,Completed,TRUE,FALSE,M05,Angelo Valdez
+a 85,SE19,Mullet,C32,    ROSSQUINN,E_126,Ashleigh Olson," XDR46,286.00 ",47.92%,   september,  MONDAY,$300.00 ,45 minutes,Completed,FALSE,FALSE,M09,  BELLA SUTTON
+A85, se19,Mullet,C32,Ross Quinn,   e_126,Ashleigh Olson," XDR46,286.00 ",47.92%,September,Monday,$300.00 ,45 minutes,Completed,FALSE,FALSE,m  09,Bella Sutton
+,,,,,,,,,,,,,,,,,
+   A87,SE11,Highlights,  C48,SKYE GALLOWAY,E_141,   Ariana YOUNG," XDR46,272.00 ",8:45,September,Monday,"$2,000.00 ",120 minutes,  COMPLETED,FALSE,FALSE,M02,Amaya Coleman
+,,,,,,,,,,,,,,,,,
+A93,  SE19, mullet,C16,  Olly Mcclain,   E_133,Rhodey Page," XDR46,276.00 ",18:00,September,   FRIDAY,$300.00 ,45 minutes,Completed,TRUE,FALSE,M04,Rupert Dean
+A102,SE02,BLOWDRY,   C1,Isha Berry,E_117,CHERYL   warner,28/09/2026,11:45,  SEPTEMBER,Monday,$600.00 ,30  MINUTES,Completed,FALSE,FALSE,m02,Amaya Coleman
+  A127, se 18,   trim,C41,Alyssa Norton,E_135,Isa Rose,27/09/2026,13:00,September,Sunday,$200.00 ,30 minutes,   COMPLETED,FALSE,FALSE,M01,Clementine Phillips
+,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+A129,SE23,    Hair extensions,C43,Eren   wood,e_127,Zaradean,10/09/2026,10:00,September,thursday,"$6,000.00 ",150 minutes,Completed,FALSE,FALSE,M16,ELLIOTCHAN
+A137,s ee18,Trim,  c19,Bobby Lewis,E_119,Malachi Bates,24/09/2026,14:30,  september,Thursday,$200.00 ,30    MINUTES,Completed,TRUE,FALSE,  M07,Sami Li
+A137,SE18,Trim,C19,bobby lewis,  e_119,Malachi Bates,24/09/2026,14:30,September,   Thursday,$200.00 ,30 minutes,Completed,TRUE,FALSE,M07,sami li
+  A151,se 0 6,Hair coloring (brown), C9,    jazmine  MILLS,E_111,Hugh Barnes,04/09/2026,12:30,september,friday,"$1,000.00 ",90 minutes,Completed,TRUE,FALSE,    M02,Amaya Coleman

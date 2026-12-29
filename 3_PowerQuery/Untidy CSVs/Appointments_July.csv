@@ -1,0 +1,15 @@
+﻿APPOINTMENTID,ServiceID,service,client id,Client,employeeID,Employee,Date,Time,  month,Day,price,Duration,Status,Peak?,High-value cancellation?,ManagerID,Manager
+AppointmentID,ServiceID,Service,ClientID,Client,EmployeeID,Employee,Date,Time,Month,Day,Price,duration,Status,peak,High-value cancellation?,manager id ,MANAGER
+,,,,,,,,,,,,,,,,,
+A39,SE08,Bleaching,C36,Wilson Long,E_139,Christian Jenkins,26/07/2026,15:00,July,Sunday,"$2,000.00 ",90 minutes,Completed,TRUE,FALSE,M18,  Clyde WILSON
+a77,se 23,Hair extensions,C2,aiza  robinson,E_118,Anaya Wells,21/07/2026,18:00,JULY,   Tuesday,"$6,000.00 ",150 minutes,  Completed,FALSE,FALSE,  m07,Sami Li
+A99,SE19,Mullet,  c6,Nico O'Brien,E_103,UZAIR ORTEGA,4623400.00%,0.666666667,July,Friday,$300.00 ,45 minutes,Cancelled,TRUE,FALSE,M02,AMAYA COLEMAN
+A99,SE19,MULLET,C6,Nico O'Brien,E_103,Uzair Ortega,31/07/2026,16:00,July,  Friday,$300.00 ,45 Minutes,CANCELLED,TRUE,FALSE,m 02,Amaya Coleman
+a101,se22,Haircut (other),c10,Harrison Burns,E_110, Anish Jacobs,21/07/2026,11:15,July,tuesday,$400.00 ,45 minutes,  Completed,FALSE,FALSE,M16,Elliot Chan
+,,,,,,,,,,,,,,,,,
+A112,SE14,Layered haircut,C9,JAZMINE MILLS,E_127,Zara Dean,20/07/2026,15:45,  JULY,Monday,$300.00 ,45 minutes,  COMPLETED,TRUE,FALSE,m12,LUCINDA   BURTON
+A112,  se14,Layered haircut,C9,Jazmine Mills,E_127,Zara Dean,46223    ,15:45,July,Monday,$300.00 ,45 MINUTES,Completed,TRUE,FALSE,M12,Lucinda Burton
+a 117,SE16,buzzcut,C16,OLLY McClain,  e_119,   Malachi Bates,14/07/2026,17:15,July,Tuesday,$200.00 ,20 minutes,Completed,FALSE,FALSE,M02,  Amaya COLEMAN
+A122,  se 12,bridal  hairstyle,c34,Rebecca Sawyer,E_133,RHODEY  PAGE,20/07/2026,14:00,   July,MONDAY,"$6,000.00 ",120 minutes,COMPELTED,FALSE,FALSE,M01,Clementine Phillips
+  a156,SE13,Blunt haircut,C16,OLLY MCCLAIN,  e_126,Ashleigh Olson," XDR46,210.00 ",10:15,July,Tuesday,$200.00 ,30 MINutes,Completed,FALSE,FALSE,   M04,  RUPERTDean
+  a 156,SE13,  blunt hair cut,C16,Olly Mcclain,E_126,  ASHLEIGHOlson,07/07/2026,10:15,July,Tuesday,$200.00 ,30 minutes,Completed,FALSE,FALSE,M04,Rupert Dean
